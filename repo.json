@@ -1,0 +1,42 @@
+{
+  "repo": "Alienware-Desktop-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Desktop",
+  "display_name": "Alienware Desktop",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Alienware Desktop (3 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "desktop",
+    "intel",
+    "alienware"
+  ],
+  "models": [
+    {
+      "rel": "台式机/Intel/Alienware/Alienware Alpha R2 ASM201",
+      "slug": "alienware-alpha-r2-asm201-efi",
+      "title_en": "Alienware Alpha R2 ASM201",
+      "folder": "Alienware-Alpha-R2-ASM201",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Alienware/Alienware Aurora R3",
+      "slug": "alienware-aurora-r3-e3-1240-efi",
+      "title_en": "Alienware Aurora R3",
+      "folder": "Alienware-Aurora-R3",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Alienware/Alienware Aurora R7",
+      "slug": "alienware-aurora-r7-efi",
+      "title_en": "Alienware Aurora R7",
+      "folder": "Alienware-Aurora-R7",
+      "version": "1.0.8"
+    }
+  ]
+}
