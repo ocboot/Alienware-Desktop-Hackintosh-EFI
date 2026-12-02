@@ -17,9 +17,9 @@
 
 ## Supported Models
 
-- **Alienware Alpha R2 ASM201** — [EFI Download](https://github.com/ocboot/Alienware-Desktop-Hackintosh-EFI/releases/download/latest/Alienware-Alpha-R2-ASM201-EFI.7z) · [Details](https://ocboot.com/alienware-alpha-r2-asm201-efi/)
-- **Alienware Aurora R3** — [EFI Download](https://github.com/ocboot/Alienware-Desktop-Hackintosh-EFI/releases/download/latest/Alienware-Aurora-R3-EFI.7z) · [Details](https://ocboot.com/alienware-aurora-r3-e3-1240-efi/)
-- **Alienware Aurora R7** — [EFI Download](https://github.com/ocboot/Alienware-Desktop-Hackintosh-EFI/releases/download/latest/Alienware-Aurora-R7-EFI.7z) · [Details](https://ocboot.com/alienware-aurora-r7-efi/)
+- **Alienware Alpha R2 ASM201** — [EFI Download](https://github.com/ocboot/Alienware-Desktop-Hackintosh-EFI/releases/download/latest/Alienware-Alpha-R2-ASM201-EFI.7z) · [Details](https://ocboot.com/alienware-alpha-r2-asm201-hackintosh-efi/)
+- **Alienware Aurora R3** — [EFI Download](https://github.com/ocboot/Alienware-Desktop-Hackintosh-EFI/releases/download/latest/Alienware-Aurora-R3-EFI.7z) · [Details](https://ocboot.com/alienware-aurora-r3-e3-1240-hackintosh-efi/)
+- **Alienware Aurora R7** — [EFI Download](https://github.com/ocboot/Alienware-Desktop-Hackintosh-EFI/releases/download/latest/Alienware-Aurora-R7-EFI.7z) · [Details](https://ocboot.com/alienware-aurora-r7-hackintosh-efi/)
 
 ## Installation Guide
 
